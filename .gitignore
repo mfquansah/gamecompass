@@ -1,0 +1,7 @@
+data/raw/
+.venv/
+__pycache__/
+node_modules/
+.next/
+data/processed/
+web/public/data/
